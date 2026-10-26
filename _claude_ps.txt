@@ -1,0 +1,8 @@
+﻿
+   Id ProcessName        MainWindowTitle                                                                                StartTime        
+   -- -----------        ---------------                                                                                ---------        
+ 8392 RobloxCrashHandler                                                                                                25/10/26 02:50:57
+10080 RobloxStudioBeta   C:\Users\username\Desktop\CLAUDE USE THIS\roblox animation\studio\gneef_set.rbxlx - Roblox Studio 25/10/26 02:50:55
+
+
+

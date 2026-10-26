@@ -1,0 +1,54 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>html,body{margin:0;background:#000;overflow:hidden}</style>
+<script type="importmap">
+{ "imports": {
+  "three": "/node_modules/three/build/three.module.js",
+  "three/addons/": "/node_modules/three/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<script type="module">
+// Scene contract: a module exporting  async setup({ THREE, renderer, width, height }) -> { render(t) }
+// render(t) draws the frame for time t seconds (deterministic, no wall-clock).
+import * as THREE from 'three';
+const q = new URLSearchParams(location.search);
+const W = +q.get('w'), H = +q.get('h'), FRAMES = +q.get('frames'), FPS = +q.get('fps');
+const stills = (q.get('still') || '').split(',').filter(Boolean).map(Number);
+const post = (path, body) => fetch(path, { method: 'POST', body });
+const log = (m) => post('/log', String(m));
+window.onerror = (m, s, l, c, e) => log('ERROR ' + m + ' @' + s + ':' + l + ' ' + (e && e.stack));
+window.onunhandledrejection = (e) => log('REJECT ' + (e.reason && (e.reason.stack || e.reason)));
+
+const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true, powerPreference: 'high-performance' });
+renderer.setPixelRatio(1);
+renderer.setSize(W, H);
+document.body.appendChild(renderer.domElement);
+const gl = renderer.getContext();
+const dbg = gl.getExtension('WEBGL_debug_renderer_info');
+log('GPU: ' + (dbg ? gl.getParameter(dbg.UNMASKED_RENDERER_WEBGL) : gl.getParameter(gl.RENDERER)));
+
+const mod = await import('/' + q.get('scene') + '?v=' + Date.now());
+const scene = await mod.setup({ THREE, renderer, width: W, height: H, params: Object.fromEntries(q) });
+
+const grab = (name) => new Promise((res) => renderer.domElement.toBlob(async (b) => { await post('/frame?name=' + name, b); res(); }, 'image/png'));
+const t0 = performance.now();
+if (stills.length) {
+  for (let i = 0; i < stills.length; i++) {
+    await scene.render(stills[i]);
+    await grab('still_' + String(i).padStart(2, '0') + '.png');
+  }
+} else {
+  for (let i = 0; i < FRAMES; i++) {
+    await scene.render(i / FPS);
+    await grab('f' + String(i).padStart(5, '0') + '.png');
+  }
+}
+const n = stills.length || FRAMES;
+await post('/done', `ok ${n} frames in ${((performance.now() - t0) / 1000).toFixed(1)}s`);
+</script>
+</body>
+</html>

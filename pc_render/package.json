@@ -1,0 +1,12 @@
+{
+  "name": "gneef-pc-render",
+  "private": true,
+  "type": "module",
+  "description": "GPU render harness: runs three.js scenes in headless Chrome on this PC and captures frames",
+  "scripts": {
+    "render": "node render.mjs"
+  },
+  "dependencies": {
+    "three": "0.170.0"
+  }
+}

@@ -1,0 +1,193 @@
+[
+    {
+        "id":  "test_shell_hero",
+        "file":  "test_shell_hero.glb",
+        "kind":  "hair",
+        "attachment":  "HairAttachment",
+        "offset":  [
+                       0,
+                       -0.61,
+                       0
+                   ],
+        "rotation":  [
+                         0,
+                         0,
+                         0
+                     ],
+        "scale":  1,
+        "recolor":  {
+                        "*":  "keep"
+                    },
+        "painted":  true,
+        "source":  "generated locally by gneef3d/tools/export_glb.mjs from web/hairshell.js \u0027sh:hero\u0027",
+        "author":  "this project",
+        "licence":  "own work"
+    },
+    {
+        "id":  "hair_long_sloyd",
+        "file":  "src/sloyd_zecvp/zecvp.glb",
+        "kind":  "hair",
+        "attachment":  "HairAttachment",
+        "extract":  {
+                        "hue":  [
+                                    34,
+                                    70
+                                ],
+                        "minSat":  0.18,
+                        "minL":  0.2,
+                        "minY":  0.55,
+                        "fill":  8,
+                        "fillMinY":  0.9
+                    },
+        "fit":  {
+                    "width":  1.7,
+                    "depth":  1.68,
+                    "top":  0.2,
+                    "dz":  -0.05
+                },
+        "recolor":  {
+                        "*":  "hair"
+                    },
+        "painted":  true,
+        "source":  "https://www.sloyd.ai/free-3d-models/model/a-male-character-with-long-blonde-hair-and-no-accesories-zecvp",
+        "author":  "Anonymous, generated with Sloyd",
+        "licence":  "CC BY 4.0",
+        "status":  "adopted r26"
+    },
+    {
+        "id":  "hair_messy_chibi",
+        "file":  "src/sloyd_t6zhhnze/t6zhhnze.glb",
+        "kind":  "hair",
+        "attachment":  "HairAttachment",
+        "extract":  {
+                        "fill":  6,
+                        "maxL":  0.2,
+                        "minY":  0.55
+                    },
+        "fit":  {
+                    "width":  1.6,
+                    "depth":  1.6,
+                    "top":  0.1,
+                    "dz":  0
+                },
+        "recolor":  {
+                        "*":  "hair"
+                    },
+        "painted":  true,
+        "source":  "https://sloyd.ai (job t6zhhnze)",
+        "author":  "see CREDITS.md",
+        "licence":  "CC BY 4.0",
+        "status":  "rejected r26 (see STATUS.md), not used in renders"
+    },
+    {
+        "id":  "hair_long_red",
+        "file":  "src/sloyd_z3p26yeh/z3p26yeh.glb",
+        "kind":  "hair",
+        "attachment":  "HairAttachment",
+        "extract":  {
+                        "fill":  6,
+                        "hue":  [
+                                    345,
+                                    30
+                                ],
+                        "minSat":  0.4,
+                        "minY":  0.45
+                    },
+        "fit":  {
+                    "width":  1.66,
+                    "depth":  1.6,
+                    "top":  0.14,
+                    "dz":  -0.05
+                },
+        "recolor":  {
+                        "*":  "hair"
+                    },
+        "painted":  true,
+        "source":  "https://sloyd.ai (job z3p26yeh)",
+        "author":  "see CREDITS.md",
+        "licence":  "CC BY 4.0",
+        "status":  "rejected r26 (see STATUS.md), not used in renders"
+    },
+    {
+        "id":  "hair_hero_adv",
+        "file":  "src/sloyd_0va31bxo/0va31bxo.glb",
+        "kind":  "hair",
+        "attachment":  "HairAttachment",
+        "extract":  {
+                        "fill":  6,
+                        "hue":  [
+                                    10,
+                                    45
+                                ],
+                        "minSat":  0.25,
+                        "maxL":  0.42,
+                        "minY":  0.78
+                    },
+        "fit":  {
+                    "width":  1.62,
+                    "depth":  1.6,
+                    "top":  0.16,
+                    "dz":  0
+                },
+        "recolor":  {
+                        "*":  "hair"
+                    },
+        "painted":  true,
+        "source":  "https://sloyd.ai (job 0va31bxo)",
+        "author":  "see CREDITS.md",
+        "licence":  "CC BY 4.0",
+        "status":  "rejected r26 (see STATUS.md), not used in renders"
+    },
+    {
+        "id":  "hair_old_puffy",
+        "file":  "src/sloyd_2djm9jgl/2djm9jgl.glb",
+        "kind":  "hair",
+        "attachment":  "HairAttachment",
+        "extract":  {
+                        "fill":  6,
+                        "maxSat":  0.16,
+                        "minL":  0.48,
+                        "minY":  0.82
+                    },
+        "fit":  {
+                    "width":  1.62,
+                    "depth":  1.6,
+                    "top":  0.22,
+                    "dz":  -0.05
+                },
+        "recolor":  {
+                        "*":  "hair"
+                    },
+        "painted":  true,
+        "source":  "https://sloyd.ai (job 2djm9jgl)",
+        "author":  "see CREDITS.md",
+        "licence":  "CC BY 4.0",
+        "status":  "rejected r26 (see STATUS.md), not used in renders"
+    },
+    {
+        "id":  "hair_bun_gran",
+        "file":  "src/sloyd_he58yy1d/he58yy1d.glb",
+        "kind":  "hair",
+        "attachment":  "HairAttachment",
+        "extract":  {
+                        "fill":  6,
+                        "maxSat":  0.16,
+                        "minL":  0.42,
+                        "minY":  0.8
+                    },
+        "fit":  {
+                    "width":  1.48,
+                    "depth":  1.5,
+                    "top":  0.42,
+                    "dz":  -0.05
+                },
+        "recolor":  {
+                        "*":  "hair"
+                    },
+        "painted":  true,
+        "source":  "https://sloyd.ai (job he58yy1d)",
+        "author":  "see CREDITS.md",
+        "licence":  "CC BY 4.0",
+        "status":  "rejected r26 (see STATUS.md), not used in renders"
+    }
+]

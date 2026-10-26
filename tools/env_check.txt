@@ -1,0 +1,9 @@
+﻿C:\Program Files\Google\Chrome\Application\chrome.exe : True
+C:\Program Files (x86)\Google\Chrome\Application\chrome.exe : False
+C:\Users\username\AppData\Local\Google\Chrome\Application\chrome.exe : False
+C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe : True
+C:\Program Files\Microsoft\Edge\Application\msedge.exe : False
+npm: 12.2.0
+GPU: Radeon RX 580 Series 31.0.12027.9001
+RAM GB: 15.9
+CPU: AMD Ryzen 5 3600X 6-Core Processor             

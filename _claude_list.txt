@@ -1,0 +1,5 @@
+﻿       620  _claude_list.ps1
+         0  _claude_list.txt
+node v24.22.0
+Python 3.12.10
+ffmpeg version 9.0.2-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers

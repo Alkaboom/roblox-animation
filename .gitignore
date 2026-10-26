@@ -1,0 +1,28 @@
+# r28 GitHub prep (nothing committed yet: git is not installed on this PC)
+# dependencies (reinstall with `npm install` in gneef3d/ and pc_render/)
+node_modules/
+# browser profiles and caches written by the render/frame-grab tools
+.chrome-profile/
+.chrome-yt/
+**/.chrome-profile/
+**/.chrome-yt/
+__pycache__/
+*.pyc
+.cache/
+# secrets: keys live in a local .env only (e.g. ELEVENLABS_API_KEY), never in the repo
+.env
+.env.*
+*.key
+*.pem
+*secret*
+*token*.txt
+# logs, temp, OS junk
+*.log
+*.tmp
+Thumbs.db
+desktop.ini
+.DS_Store
+# per-frame render dumps (1.6 GB of JPG sequences; every one is rebuilt by clip10.mjs / the scene scripts)
+renders/**/frames/
+renders/**/*_frames/
+pc_render/out/
