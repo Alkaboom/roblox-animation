@@ -1,0 +1,8 @@
+file 'C:/Users/username/Desktop/CLAUDE USE THIS/roblox animation/renders/r5/seg1.mp4'
+file 'C:/Users/username/Desktop/CLAUDE USE THIS/roblox animation/renders/r5/seg2.mp4'
+file 'C:/Users/username/Desktop/CLAUDE USE THIS/roblox animation/renders/r5/seg3.mp4'
+file 'C:/Users/username/Desktop/CLAUDE USE THIS/roblox animation/renders/r5/seg4.mp4'
+file 'C:/Users/username/Desktop/CLAUDE USE THIS/roblox animation/renders/r5/seg5.mp4'
+file 'C:/Users/username/Desktop/CLAUDE USE THIS/roblox animation/renders/r5/seg6.mp4'
+file 'C:/Users/username/Desktop/CLAUDE USE THIS/roblox animation/renders/r5/seg7.mp4'
+file 'C:/Users/username/Desktop/CLAUDE USE THIS/roblox animation/renders/r5/seg8.mp4'

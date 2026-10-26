@@ -1,0 +1,6 @@
+[
+ {"label": "Front: long hair (Gneef mom, 6GQ8 43 s)", "gneef": "refs/gneef_video/6GQ8fmJCd_Q_0-75@1/f0043.jpg", "gbox": [0.1, 0.1, 0.9, 0.6], "old": "renders/r25/shl_0.jpg", "new": "renders/r25/sl_0.jpg", "box": [0, 0, 1, 0.75]},
+ {"label": "3/4", "gneef": "refs/gneef_video/6GQ8fmJCd_Q_0-75@1/f0042.jpg", "gbox": [0.2, 0.2, 1.0, 0.7], "old": "renders/r25/shl_1.jpg", "new": "renders/r25/sl_1.jpg", "box": [0, 0, 1, 0.75]},
+ {"label": "Side", "gneef": "refs/gneef_video/J0OQXSo1chk_0-150@1/f0029.jpg", "gbox": [0, 0.15, 0.9, 0.75], "old": "renders/r25/shl_2.jpg", "new": "renders/r25/sl_2.jpg", "box": [0, 0, 1, 0.75]},
+ {"label": "Back", "gneef": "refs/gneef_video/J0OQXSo1chk_0-150@1/f0029.jpg", "gbox": [0, 0.15, 0.9, 0.75], "old": "renders/r25/shl_3.jpg", "new": "renders/r25/sl_3.jpg", "box": [0, 0, 1, 0.75]}
+]

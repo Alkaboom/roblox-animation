@@ -1,0 +1,5 @@
+[
+ {"label": "Shot 3 noob: arched brows + open red smile (Gneef f0007)", "gneef": "refs/gneef_video/ref_stills/f0007.jpg", "gbox": [0.72, 0.5, 0.95, 0.58], "old": "renders/r21/s3_1.jpg", "new": "renders/r22/s3_1.jpg", "box": [0.67, 0.395, 0.84, 0.475]},
+ {"label": "Shot 3 SpeedyBlox: half-lidded eye + side smirk (Gneef f0007)", "gneef": "refs/gneef_video/ref_stills/f0007.jpg", "gbox": [0.38, 0.5, 0.62, 0.6], "old": "renders/r21/s3_1.jpg", "new": "renders/r22/s3_1.jpg", "box": [0.42, 0.39, 0.57, 0.47]},
+ {"label": "Hair shadows stay orange (were going deep red)", "gneef": "renders/r16/gneef_hair_refs.jpg", "gbox": [0.33, 0, 0.67, 0.94], "old": "renders/r21/lp_3.jpg", "new": "renders/r22/lp_3.jpg", "box": [0, 0.08, 1, 0.8]}
+]

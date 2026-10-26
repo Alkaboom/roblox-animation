@@ -1,0 +1,56 @@
+[
+    {
+        "label":  "Hero hair: smooth soft shading (lit facets read as broken glass), fringe covers the forehead",
+        "gneef":  "refs/gneef_video/ref_stills/f0005.jpg",
+        "gbox":  [
+                     0.2,
+                     0.3,
+                     0.85,
+                     0.65
+                 ],
+        "old":  "renders/r20/s2_2.jpg",
+        "new":  "renders/r21/s2_2.jpg",
+        "box":  [
+                    0.15,
+                    0.27,
+                    0.85,
+                    0.62
+                ]
+    },
+    {
+        "label":  "Hero hair close-up (Gneef\u0027s 3.33 s angle)",
+        "gneef":  "renders/r16/gneef_hair_refs.jpg",
+        "gbox":  [
+                     0.33,
+                     0,
+                     0.67,
+                     0.94
+                 ],
+        "old":  "renders/r20/lp_3.jpg",
+        "new":  "renders/r21/lp_3.jpg",
+        "box":  [
+                    0,
+                    0.08,
+                    1,
+                    0.8
+                ]
+    },
+    {
+        "label":  "Shot 3: trio shoulder to shoulder, fills the frame (less empty road)",
+        "gneef":  "refs/gneef_video/ref_stills/f0007.jpg",
+        "gbox":  [
+                     0,
+                     0.25,
+                     1,
+                     0.85
+                 ],
+        "old":  "renders/r20/s3_1.jpg",
+        "new":  "renders/r21/s3_1.jpg",
+        "box":  [
+                    0,
+                    0.25,
+                    1,
+                    0.85
+                ]
+    }
+]

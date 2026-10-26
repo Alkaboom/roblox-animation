@@ -1,0 +1,6 @@
+[
+ {"label": "Front (Gneef NY5M f96)", "gneef": "refs/gneef_video/NY5Ma2qKmzM_0-150@1/f0096.jpg", "gbox": [0.1, 0.3, 0.9, 0.85], "old": "renders/r23/sh_3.jpg", "obox": [0, 0.1, 1, 0.78], "new": "renders/r25/at_0.jpg", "box": [0, 0, 1, 0.75]},
+ {"label": "3/4 (Gneef NY5M f101)", "gneef": "refs/gneef_video/NY5Ma2qKmzM_0-150@1/f0101.jpg", "gbox": [0.1, 0.3, 0.9, 0.8], "old": "renders/r23/sh_4.jpg", "obox": [0, 0.1, 1, 0.78], "new": "renders/r25/at_1.jpg", "box": [0, 0, 1, 0.75]},
+ {"label": "Side (Gneef NY5M f114)", "gneef": "refs/gneef_video/NY5Ma2qKmzM_0-150@1/f0114.jpg", "gbox": [0.05, 0.2, 0.75, 0.7], "old": "renders/r23/sh_5.jpg", "obox": [0, 0.1, 1, 0.78], "new": "renders/r25/at_2.jpg", "box": [0, 0, 1, 0.75]},
+ {"label": "Back (Gneef J0OQ f61)", "gneef": "refs/gneef_video/J0OQXSo1chk_0-150@1/f0061.jpg", "gbox": [0.3, 0.4, 0.9, 0.72], "old": "renders/r23/sh_7.jpg", "obox": [0, 0.1, 1, 0.78], "new": "renders/r25/at_3.jpg", "box": [0, 0, 1, 0.75]}
+]

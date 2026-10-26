@@ -1,0 +1,7 @@
+[
+ {"label": "Old man, front (Gneef J0OQ 140 s)", "gneef": "refs/gneef_video/J0OQXSo1chk_0-150@1/f0140.jpg", "gbox": [0.2, 0.15, 0.9, 0.6], "old": "renders/r26/pk_0.jpg", "new": "renders/r26/pk_4.jpg", "box": [0.1, 0.05, 0.9, 0.85]},
+ {"label": "Old man, 3/4 (Gneef a9F3 49 s)", "gneef": "refs/gneef_video/a9F3W62BZF8_0-75@1/f0049.jpg", "gbox": [0.15, 0.2, 0.85, 0.6], "old": "renders/r26/pk_1.jpg", "new": "renders/r26/pk_5.jpg", "box": [0.1, 0.05, 0.9, 0.85]},
+ {"label": "Old man, back", "gneef": "refs/gneef_video/a9F3W62BZF8_0-75@1/f0055.jpg", "gbox": [0.2, 0.1, 0.9, 0.6], "old": "renders/r26/pk_3.jpg", "new": "renders/r26/pk_7.jpg", "box": [0.1, 0.05, 0.9, 0.85]},
+ {"label": "Long hair, front (Gneef mom 6GQ8 43 s)", "gneef": "refs/gneef_video/6GQ8fmJCd_Q_0-75@1/f0043.jpg", "gbox": [0.1, 0.1, 0.9, 0.6], "old": "renders/r26/pk_8.jpg", "new": "renders/r26/pk_12.jpg", "box": [0.1, 0.05, 0.9, 0.85]},
+ {"label": "Long hair, side", "gneef": "refs/gneef_video/J0OQXSo1chk_0-150@1/f0029.jpg", "gbox": [0, 0.15, 0.9, 0.75], "old": "renders/r26/pk_10.jpg", "new": "renders/r26/pk_14.jpg", "box": [0.1, 0.05, 0.9, 0.85]}
+]

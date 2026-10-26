@@ -1,0 +1,9 @@
+[
+ {"label": "Front", "gneef": "refs/gneef_video/NY5Ma2qKmzM_0-150@1/f0096.jpg", "gbox": [0.1, 0.3, 0.9, 0.85], "old": "renders/r28/sh_0.jpg", "new": "renders/r29/hero_0.jpg", "box": [0, 0.1, 1, 0.78]},
+ {"label": "Three-quarter", "gneef": "refs/gneef_video/NY5Ma2qKmzM_0-150@1/f0101.jpg", "gbox": [0.1, 0.3, 0.9, 0.8], "old": "renders/r28/sh_1.jpg", "new": "renders/r29/hero_1.jpg", "box": [0, 0.1, 1, 0.78]},
+ {"label": "Left side", "gneef": "refs/gneef_video/NY5Ma2qKmzM_0-150@1/f0114.jpg", "gbox": [0.05, 0.2, 0.75, 0.7], "old": "renders/r28/sh_2.jpg", "new": "renders/r29/hero_2.jpg", "box": [0, 0.1, 1, 0.78]},
+ {"label": "Right side", "gneef": "refs/gneef_video/NY5Ma2qKmzM_0-150@1/f0052.jpg", "gbox": [0.3, 0.2, 1, 0.6], "old": "renders/r28/sh_3.jpg", "new": "renders/r29/hero_3.jpg", "box": [0, 0.1, 1, 0.78]},
+ {"label": "Back", "gneef": "refs/gneef_video/J0OQXSo1chk_0-150@1/f0061.jpg", "gbox": [0.3, 0.4, 0.9, 0.72], "old": "renders/r28/sh_4.jpg", "new": "renders/r29/hero_4.jpg", "box": [0, 0.1, 1, 0.78]},
+ {"label": "Above", "gneef": "refs/gneef_video/NY5Ma2qKmzM_0-150@1/f0063.jpg", "gbox": [0.2, 0.35, 0.8, 0.7], "old": "renders/r28/sh_5.jpg", "new": "renders/r29/hero_5.jpg", "box": [0, 0.1, 1, 0.78]},
+ {"label": "Close-up (Gneef's 3.33 s angle)", "gneef": "refs/gneef_video/J0OQXSo1chk_0-150@1/f0051.jpg", "gbox": [0.15, 0.1, 0.95, 0.6], "old": "renders/r28/sh_6.jpg", "new": "renders/r29/hero_6.jpg", "box": [0, 0.1, 1, 0.78]}
+]

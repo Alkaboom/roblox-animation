@@ -1,0 +1,7 @@
+[
+ {"label": "Classroom desk + chair: wood grain + bump, AO, darker falloff (were flat orange)", "gneef": "refs/gneef_video/a9F3W62BZF8_29-39@30/f0189.jpg", "gbox": [0.2, 0.45, 1, 1], "old": "renders/r24/a9/s_4.jpg", "new": "renders/r25/a9/s_4.jpg", "box": [0, 0.5, 1, 1]},
+ {"label": "Grandma's table: fabric cloth, frosted cake, lamp falloff", "gneef": "refs/gneef_video/a9F3W62BZF8_29-39@30/f0288.jpg", "gbox": [0.3, 0.3, 1, 0.8], "old": "renders/r24/a9/s_8.jpg", "new": "renders/r25/a9/s_8.jpg", "box": [0.3, 0.25, 1, 0.75]},
+ {"label": "Hall: pew wood, window glow, contact shadows between the kids", "gneef": "refs/gneef_video/a9F3W62BZF8_29-39@30/f0060.jpg", "gbox": [0, 0, 1, 0.6], "old": "renders/r24/a9/s_1.jpg", "new": "renders/r25/a9/s_1.jpg", "box": [0, 0, 1, 0.6]},
+ {"label": "Faces r23 -> r24/25: 1.4x bigger, thick lines, Gneef colours", "gneef": "refs/gneef_video/a9F3W62BZF8_29-39@30/f0110.jpg", "gbox": [0.1, 0.05, 0.9, 0.5], "old": "renders/r23/a9/s_2.jpg", "new": "renders/r25/a9/s_2.jpg", "box": [0.0, 0.2, 1.0, 0.75]}
+]
+

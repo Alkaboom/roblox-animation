@@ -1,0 +1,10 @@
+[
+ {"label": "Hero front (Gneef NY5M f96)", "gneef": "refs/gneef_video/NY5Ma2qKmzM_0-150@1/f0096.jpg", "gbox": [0.1, 0.3, 0.9, 0.85], "old": "renders/r23/lpold_3.jpg", "new": "renders/r23/sh_3.jpg", "box": [0, 0.1, 1, 0.78]},
+ {"label": "Hero 3/4 (Gneef NY5M f101)", "gneef": "refs/gneef_video/NY5Ma2qKmzM_0-150@1/f0101.jpg", "gbox": [0.1, 0.3, 0.9, 0.8], "old": "renders/r23/lpold_4.jpg", "new": "renders/r23/sh_4.jpg", "box": [0, 0.1, 1, 0.78]},
+ {"label": "Hero side (Gneef NY5M f114)", "gneef": "refs/gneef_video/NY5Ma2qKmzM_0-150@1/f0114.jpg", "gbox": [0.05, 0.2, 0.75, 0.7], "old": "renders/r23/lpold_5.jpg", "new": "renders/r23/sh_5.jpg", "box": [0, 0.1, 1, 0.78]},
+ {"label": "Hero back 3/4 (Gneef NY5M f52)", "gneef": "refs/gneef_video/NY5Ma2qKmzM_0-150@1/f0052.jpg", "gbox": [0.3, 0.2, 1, 0.6], "old": "renders/r23/lpold_6.jpg", "new": "renders/r23/sh_6.jpg", "box": [0, 0.1, 1, 0.78]},
+ {"label": "Hero back (Gneef J0OQ f61)", "gneef": "refs/gneef_video/J0OQXSo1chk_0-150@1/f0061.jpg", "gbox": [0.3, 0.4, 0.9, 0.72], "old": "renders/r23/lpold_7.jpg", "new": "renders/r23/sh_7.jpg", "box": [0, 0.1, 1, 0.78]},
+ {"label": "Hero close-up (Gneef J0OQ f51)", "gneef": "refs/gneef_video/J0OQXSo1chk_0-150@1/f0051.jpg", "gbox": [0.15, 0.1, 0.95, 0.6], "old": "renders/r23/lpold_9.jpg", "new": "renders/r23/sh_9.jpg", "box": [0, 0.1, 1, 0.78]},
+ {"label": "Black hair (Gneef Theo NY5M f121)", "gneef": "refs/gneef_video/NY5Ma2qKmzM_0-150@1/f0121.jpg", "gbox": [0.1, 0.2, 0.9, 0.65], "old": "renders/r23/lpold_0.jpg", "new": "renders/r23/sh_0.jpg", "box": [0.55, 0.0, 0.92, 0.2]},
+ {"label": "Old man + moustache (Gneef J0OQ f140)", "gneef": "refs/gneef_video/J0OQXSo1chk_0-150@1/f0140.jpg", "gbox": [0.2, 0.15, 0.9, 0.6], "old": "renders/r23/lpold_0.jpg", "new": "renders/r23/sh_0.jpg", "box": [0.08, 0.78, 0.45, 0.98]}
+]

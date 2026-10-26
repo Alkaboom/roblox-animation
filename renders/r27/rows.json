@@ -1,0 +1,6 @@
+[
+ {"label": "Squint ')m(': arcs 1.6x, lower, small sad brows", "gneef": "refs/gneef_video/J0OQXSo1chk_0-150@1/f0039.jpg", "gbox": [0.15, 0.25, 0.95, 0.75], "old": "renders/r24/fb_1.jpg", "new": "renders/r27/fb_1.jpg", "box": [0.12, 0.06, 0.88, 0.82]},
+ {"label": "Terror/scream: tall mouth, corners down, top+bottom lavender teeth", "gneef": "refs/gneef_video/6GQ8fmJCd_Q_0-75@1/f0064.jpg", "gbox": [0.1, 0.25, 0.95, 0.65], "old": "renders/r24/fb_21.jpg", "new": "renders/r27/fb_21.jpg", "box": [0.12, 0.06, 0.88, 0.82]},
+ {"label": "Sweat fear: droopy lids, worried brows, red open mouth", "gneef": "refs/gneef_video/a9F3W62BZF8_0-75@1/f0015.jpg", "gbox": [0.15, 0.2, 0.9, 0.55], "old": "renders/r24/fb_23.jpg", "new": "renders/r27/fb_23.jpg", "box": [0.12, 0.06, 0.88, 0.82]},
+ {"label": "Old man sad: plain tall ovals + frown, beard below the mouth", "gneef": "refs/gneef_video/a9F3W62BZF8_0-75@1/f0050.jpg", "gbox": [0.15, 0.25, 0.85, 0.6], "old": "renders/r24/fb_25.jpg", "new": "renders/r27/fb_25.jpg", "box": [0.12, 0.06, 0.88, 0.82]}
+]
