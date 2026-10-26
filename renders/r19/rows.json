@@ -1,0 +1,7 @@
+[
+ {"label": "Hero hair: new low-poly system (solid clumps, 3-tone flat shading)", "gneef": "refs/gneef_video/ref_stills/f0005.jpg", "gbox": [0.2, 0.3, 0.85, 0.65], "old": "renders/r18/s2_2.jpg", "new": "renders/r19/s2_2.jpg", "box": [0.15, 0.27, 0.85, 0.62]},
+ {"label": "Respawn face: round eyes, arched brows, big D mouth", "gneef": "refs/gneef_video/ref_stills/f0023.jpg", "gbox": [0.38, 0.19, 0.64, 0.34], "old": "renders/r18/s8_2.jpg", "new": "renders/r19/s8_2.jpg", "box": [0.38, 0.13, 0.64, 0.27]},
+ {"label": "Back of the head: no more artichoke", "gneef": "renders/r16/gneef_hair_refs.jpg", "gbox": [0.33, 0, 0.67, 1], "old": "renders/r18/hair_0.jpg", "obox": [0.55, 0.5, 1.0, 0.85], "new": "renders/r19/lp_2.jpg", "box": [0.08, 0.0, 0.45, 0.17]},
+ {"label": "One rule-driven system: messy, short, long, buns, ponytail, old+stache, beard", "gneef": "renders/r16/gneef_faces_ref.jpg", "gbox": [0, 0, 0.5, 1], "old": "renders/r18/hair_1.jpg", "obox": [0, 0.05, 1, 0.85], "new": "renders/r19/lp_0.jpg", "box": [0, 0, 1, 1]}
+]
+

@@ -1,0 +1,7 @@
+[
+ {"label": "Hero hair in the shot: lit low-poly facets, fringe down to the brows, crown dome", "gneef": "refs/gneef_video/ref_stills/f0005.jpg", "gbox": [0.2, 0.3, 0.85, 0.65], "old": "renders/r19/s2_2.jpg", "new": "renders/r20/s2_2.jpg", "box": [0.15, 0.27, 0.85, 0.62]},
+ {"label": "Hero hair close-up (Gneef's 3.33 s angle)", "gneef": "renders/r16/gneef_hair_refs.jpg", "gbox": [0.33, 0, 0.67, 0.94], "old": "renders/r19/lp_3.jpg", "new": "renders/r20/lp_3.jpg", "box": [0, 0.08, 1, 0.8]},
+ {"label": "Black NPC hair: glossy, rounder crown, locks into the eyes", "gneef": "renders/r16/gneef_hair_refs.jpg", "gbox": [0.67, 0, 1, 0.94], "old": "renders/r19/lp_0.jpg", "new": "renders/r20/lp_0.jpg", "box": [0.55, 0.0, 0.9, 0.2]},
+ {"label": "Long hair: 6 broad uneven locks (9 read as teeth)", "gneef": "renders/r16/gneef_faces_ref.jpg", "gbox": [0.16, 0, 0.34, 1], "old": "renders/r19/lp_0.jpg", "new": "renders/r20/lp_0.jpg", "box": [0.55, 0.28, 0.88, 0.5]}
+]
+
