@@ -1,4 +1,4 @@
-$out = 'C:\Users\username\Desktop\CLAUDE USE THIS\roblox animation\tools\env_check.txt'
+$out = "$env:USERPROFILE\Desktop\CLAUDE USE THIS\roblox animation\tools\env_check.txt"
 Get-Process RobloxStudioBeta -ErrorAction SilentlyContinue | Stop-Process -Force
 $lines = @()
 foreach ($p in @("$env:ProgramFiles\Google\Chrome\Application\chrome.exe", "${env:ProgramFiles(x86)}\Google\Chrome\Application\chrome.exe", "$env:LOCALAPPDATA\Google\Chrome\Application\chrome.exe", "${env:ProgramFiles(x86)}\Microsoft\Edge\Application\msedge.exe", "$env:ProgramFiles\Microsoft\Edge\Application\msedge.exe")) {

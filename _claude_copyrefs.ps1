@@ -1,5 +1,5 @@
-$src = 'C:\Users\username\.claude\projects\C--Users-tusha-Desktop-CLAUDE-USE-THIS\c0040f01-2f34-464a-aa9c-a9824e9c1794\tool-results'
-$dst = 'C:\Users\username\Desktop\CLAUDE USE THIS\roblox animation\refs'
+$src = "$env:USERPROFILE\.claude\projects\C--Users-tusha-Desktop-CLAUDE-USE-THIS\c0040f01-2f34-464a-aa9c-a9824e9c1794\tool-results"
+$dst = "$env:USERPROFILE\Desktop\CLAUDE USE THIS\roblox animation\refs"
 New-Item -ItemType Directory -Force $dst | Out-Null
 $map = @{
   'mcp-hearthbot-blob-1792896419849-3iaehj.md'  = 'gneef_character_breakdown.md'

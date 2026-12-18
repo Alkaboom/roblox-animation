@@ -1,3 +1,5 @@
+import { homedir as _localHomeDir } from 'node:os';
+import { join as _localHomeJoin } from 'node:path';
 // Cloud version of pc_render/gneef_driver.mjs: serves the PC thread's engine (web/) and renders frames with
 // Playwright Chromium (SwiftShader). Usage:
 //   node cdriver.mjs <shot> <outDir> <w> <h> <t0,t1,...|range:a:b:fps>   -> outDir/f_<global frame>.jpg or still_<i>.jpg
@@ -25,7 +27,7 @@ const server = http.createServer((req, res) => {
   let f = null;
   if (p === '/page.html') { res.setHeader('Content-Type', 'text/html'); return res.end(PAGE); }
   if (p.startsWith('/web/')) f = path.join(HERE, WEB, p.slice(5));
-  else if (p.startsWith('/node_modules/three/')) f = path.join('/home/username/threejs', p.slice('/node_modules/three/'.length));
+  else if (p.startsWith('/node_modules/three/')) f = path.join(_localHomeJoin(_localHomeDir(), "threejs"), p.slice('/node_modules/three/'.length));
   else if (p.startsWith('/fonts/')) f = path.join('/usr/share/fonts', p.slice('/fonts/'.length));
   if (!f || !fs.existsSync(f) || fs.statSync(f).isDirectory()) { res.statusCode = 404; return res.end('nf'); }
   res.setHeader('Content-Type', MIME[path.extname(f)] || 'application/octet-stream');

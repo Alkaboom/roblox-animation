@@ -1,6 +1,6 @@
 #!/bin/bash
 # render the 6-view turnaround for the character in $1 (default hero) to out/ld_sheet.jpg
-cd /home/username/gneef
+cd "$HOME/gneef" || exit
 NODE_PATH=$(npm root -g) node driver.js lookdev out/ld_%d.jpg --still 0,1,2,3,4,5 --w 540 --h 960 2>&1 | grep -v "^still"
 python3 -c "
 from PIL import Image

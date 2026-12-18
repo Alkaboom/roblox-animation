@@ -1,4 +1,4 @@
-$out = 'C:\Users\username\Desktop\CLAUDE USE THIS\roblox animation\_claude_studio.txt'
+$out = "$env:USERPROFILE\Desktop\CLAUDE USE THIS\roblox animation\_claude_studio.txt"
 $hits = @()
 foreach ($base in @("$env:LOCALAPPDATA\Roblox\Versions", "${env:ProgramFiles(x86)}\Roblox\Versions", "$env:ProgramFiles\Roblox\Versions")) {
   if (Test-Path $base) { $hits += Get-ChildItem $base -Recurse -Filter RobloxStudioBeta.exe -ErrorAction SilentlyContinue | Select-Object -ExpandProperty FullName }

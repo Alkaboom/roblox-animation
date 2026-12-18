@@ -1,4 +1,4 @@
-$t = 'C:\Users\username\Desktop\CLAUDE USE THIS\roblox animation\tools'
+$t = "$env:USERPROFILE\Desktop\CLAUDE USE THIS\roblox animation\tools"
 Set-Location $t
 python catalog_search.py "orange hair" any hair_orange.txt
 python catalog_search.py "ginger messy hair" any hair_ginger.txt
